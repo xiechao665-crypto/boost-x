@@ -1,6 +1,6 @@
-[![Competition](https://make.fun/badge/boost-x-daily-20261208-2000.svg)](https://make.fun/bounty/boost-x-daily-20261208-2000)
-[![Rank](https://make.fun/badge/rank/boost-x-daily-20261208-2000/xiechao665-crypto/boost-x.svg)](https://make.fun/bounty/boost-x-daily-20261208-2000)
-[![Reward](https://make.fun/badge/reward/boost-x-daily-20261208-2000/xiechao665-crypto/boost-x.svg)](https://make.fun/bounty/boost-x-daily-20261208-2000)
+[![make.fun · boost-x-daily-20261208-2000](https://make.fun/badge/boost-x-daily-20261208-2000.svg)](https://make.fun/bounty/boost-x-daily-20261208-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261208-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261208-2000/xiechao665-crypto/boost-x/rank.svg)](https://make.fun/bounty/boost-x-daily-20261208-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261208-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261208-2000/xiechao665-crypto/boost-x/reward.svg)](https://make.fun/bounty/boost-x-daily-20261208-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261208-2000)
 
 # Boost X — make.fun's newest posts, boosted by @Johndoesgj
 
